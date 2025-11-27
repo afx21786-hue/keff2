@@ -3,6 +3,7 @@ import { Button } from "@/components/ui/button";
 import { ArrowRight, PlayCircle } from "lucide-react";
 import { Link } from "wouter";
 import heroBg from "@assets/generated_images/hero_background_with_kerala_elements.png";
+import conclaveImg from "@assets/generated_images/premium_founders_conclave_event_image.png";
 
 export default function Hero() {
   return (
@@ -70,8 +71,8 @@ export default function Hero() {
             {/* Main Card */}
             <div className="absolute top-10 right-10 w-80 aspect-[3/4] rounded-2xl overflow-hidden shadow-2xl border border-white/10 group hover:-translate-y-2 transition-transform duration-500">
               <img 
-                src="/attached_assets/generated_images/startup_workshop_in_kerala.png" 
-                alt="Startup Workshop" 
+                src={conclaveImg} 
+                alt="Founder's Conclave" 
                 className="w-full h-full object-cover"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-primary/90 to-transparent" />
