@@ -20,7 +20,6 @@ export default function Hero() {
 
       {/* Decorative Elements */}
       <div className="absolute top-20 right-0 w-96 h-96 bg-accent/20 rounded-full blur-[120px] pointer-events-none" />
-      <div className="absolute bottom-0 left-20 w-64 h-64 bg-gold/10 rounded-full blur-[100px] pointer-events-none" />
 
       <div className="container mx-auto px-4 md:px-6 relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
         {/* Text Content */}
