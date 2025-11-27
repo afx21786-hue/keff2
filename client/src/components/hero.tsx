@@ -7,7 +7,7 @@ import conclaveImg from "@assets/generated_images/premium_founders_conclave_even
 
 export default function Hero() {
   return (
-    <section className="relative min-h-[90vh] flex items-center overflow-hidden bg-primary">
+    <section className="relative min-h-screen flex items-center bg-primary pb-20 pt-32 md:pt-20 md:pb-0">
       {/* Background Image with Parallax-like effect */}
       <div className="absolute inset-0 z-0">
         <img 
