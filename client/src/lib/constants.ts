@@ -79,7 +79,7 @@ export const UPCOMING_EVENTS = [
     date: "May 15, 2025",
     location: "Kochi Marriott, Edappally",
     category: "Flagship",
-    image: "/attached_assets/generated_images/startup_workshop_in_kerala.png"
+    image: "/attached_assets/generated_images/kerala_startup_summit_2025.png"
   },
   {
     id: 2,
@@ -87,7 +87,7 @@ export const UPCOMING_EVENTS = [
     date: "June 10, 2025",
     location: "CET Trivandrum",
     category: "Campus",
-    image: "/attached_assets/generated_images/campus_initiative_scene.png"
+    image: "/attached_assets/generated_images/campus_workshop_scene.png"
   },
   {
     id: 3,
@@ -95,7 +95,7 @@ export const UPCOMING_EVENTS = [
     date: "June 25, 2025",
     location: "Technopark, Trivandrum",
     category: "Network",
-    image: "/attached_assets/generated_images/hero_background_with_kerala_elements.png"
+    image: "/attached_assets/generated_images/investor_pitch_event.png"
   }
 ];
 
