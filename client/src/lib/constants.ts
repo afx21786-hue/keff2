@@ -12,6 +12,9 @@ import {
   Target,
   TrendingUp
 } from "lucide-react";
+import summitImg from "@assets/generated_images/kerala_startup_summit_2025.png";
+import campusImg from "@assets/generated_images/campus_workshop_scene.png";
+import investorImg from "@assets/generated_images/investor_pitch_event.png";
 
 export const NAV_LINKS = [
   { name: "Home", href: "/" },
@@ -79,7 +82,7 @@ export const UPCOMING_EVENTS = [
     date: "May 15, 2025",
     location: "Kochi Marriott, Edappally",
     category: "Flagship",
-    image: "/attached_assets/generated_images/kerala_startup_summit_2025.png"
+    image: summitImg
   },
   {
     id: 2,
@@ -87,7 +90,7 @@ export const UPCOMING_EVENTS = [
     date: "June 10, 2025",
     location: "CET Trivandrum",
     category: "Campus",
-    image: "/attached_assets/generated_images/campus_workshop_scene.png"
+    image: campusImg
   },
   {
     id: 3,
@@ -95,7 +98,7 @@ export const UPCOMING_EVENTS = [
     date: "June 25, 2025",
     location: "Technopark, Trivandrum",
     category: "Network",
-    image: "/attached_assets/generated_images/investor_pitch_event.png"
+    image: investorImg
   }
 ];
 
