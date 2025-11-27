@@ -1,0 +1,223 @@
+Project name: Kerala Economic Forum — KEF Official Site
+Goal: A unique, premium, youthfully energetic, startup-themed website (10 pages + subpages) that exactly implements the supplied content blueprint (word-for-word content will be used on each page). Visual identity must feel premium, modern and Kerala-rooted (distinct — not “minimal agency template”). This is a competition — design to win.
+
+Tech stack (recommended for Replit):
+
+Next.js (React) with TypeScript
+
+Tailwind CSS for utility-driven styling
+
+Motion (framer-motion / Motion.dev) for animations & micro-interactions. Use Motion's scroll & stagger utilities. 
+Motion
+
+Headless CMS for content edits (Sanity / Strapi / Contentful) — optional; or JSON files for competition build
+
+Optional UI kits / inspiration: Aceternity / Sera UI / Tailwind-based animated libraries for copy-paste components. 
+Aceternity UI
++1
+
+Build & host on Replit (Next.js dev container). Provide npm scripts for dev, build, start.
+
+Design & visual direction (summary):
+
+Style: Youthful, energetic, startup-themed, powerful & inspiring, human.
+
+Look: premium + bold (not minimalist). Use layered depth, glass-like cards, subtle metallic accents, and vivid micro-interactions to convey energy and trust. Use strong custom typography, large hero, asymmetrical sections, and handcrafted illustrations or photo mashups of Kerala founders and campuses.
+
+Trends to lean on: bold visuals, micro-interactions, immersive motion and expressive type (2025 design trends). 
+Appnova
++1
+
+Primary color palette (premium + Kerala-inspired):
+
+Deep Navy (Primary): #07123B — authority / trust
+
+Teal Accent (energy / growth): #0FB9A9
+
+Premium Gold (luxury nod, kasavu inspiration): #D4AF37
+
+Warm Kasavu White (background / soft): #F8F4EA. (draws from Kerala kasavu textile tradition). 
+The Times of India
+
+Charcoal Text: #111827
+
+Use soft gradients: linear-gradient(120deg, #07123B 0%, #0B3A5A 50%, rgba(13,185,169,0.08) 100%)
+
+Typography:
+
+Headline: modern geometric display (e.g. Poppins ExtraBold / Inter Display with heavy weight) — large, characterful
+
+Body: Inter / Roboto — comfortable reading
+
+Use variable fonts where possible; increase letter-spacing for big hero headlines.
+
+Imagery & illustration:
+
+Photos: candid founders, campus workshops, Kerala landscapes subtly overlaid with gradients
+
+Custom icon set (flat + isometric hybrid) — playful but professional
+
+Micro-illustrations: simple line drawings of startups, campuses, investors.
+
+Motion system (explicit instructions for devs/animations):
+
+Page load: subtle preloader with animated logomark — then hero content fades & lifts with stagger.
+
+Hero: split-hero layout with left text block and right dynamic “cards carousel” that cycles through Programs / Impact Metrics. Parallax scroll on hero background.
+
+Staggered reveals on scroll for content blocks (40–60px movement + opacity 0→1); use IntersectionObserver + Motion’s variants.
+
+Buttons: concise hover scale (1.03), gold outline emphasis on CTA, micro-shadow on press.
+
+Metrics (impact numbers): count-up animation with slight bounce when visible.
+
+Event cards: lift + soft shadow on hover, CTA reveals on hover using transform-y and opacity.
+
+Transitions: page-to-page transitions using Motion’s layout animations for smooth entry/exit. Use accessible reduced-motion fallback.
+
+Micro-interactions: animated form focus, live validation, small success tick animation on submit.
+
+Keep all animations GPU-accelerated (transform + opacity) and under 300ms for micro-interactions. Use prefers-reduced-motion to disable non-essential motion. 
+betasofttechnology.com
++1
+
+Component & layout system (deliverables):
+
+Global: Header (logo, nav, CTAs), Footer (full link map + contact + social), Theme toggles (light/dark optional)
+
+Hero component with 3 CTA buttons: Join the Forum, Explore Our Programs, Partner With Us (prominent)
+
+Icon grid: “What We Do” (6 cards)
+
+Signature Programs cards (with micro hover flip showing details)
+
+Impact metrics component (animated numbers)
+
+Events feed (filterable: upcoming / past / campus) with event modal and gallery
+
+Partners marquee (auto-scroll) and partner detail modal
+
+Leadership grid (photo + 3-line bios)
+
+Programs master page with subcomponents for each program (Boot Camp, Conclaves, Accelerator, Founder Circles, Advisory Clinics, Campus Labs)
+
+Startup Showcase (search + tags + startup cards)
+
+Membership flows (select type → sign-up form → payment stub for future)
+
+Resources page with nested downloads (PDFs, templates) and article CMS
+
+Contact form with category dropdown, spam protection (reCAPTCHA or honeypot)
+
+Accessibility audits: correct semantic HTML, keyboard navigation, ARIA where needed, contrast ratio >= 4.5:1 for body text.
+
+SEO / performance / analytics:
+
+Proper <meta> tags, OG tags, JSON-LD organization schema, sitemap.xml and robots.txt.
+
+Images: Next.js <Image> with priority for hero; WebP fallback and responsive srcset.
+
+Lighthouse target: > 90 for Performance & Accessibility.
+
+Add simple analytics (Plausible or Google Analytics) and events for CTAs.
+
+Content implementation instructions (must include EXACT copy from blueprint):
+
+Implement every content block from the blueprint on its appropriate page (10 pages: Home, About, Programs, Startup Support, Campus Initiatives, Events, Membership, Resources, Partners, Contact).
+
+All headlines, subheads, lists, program descriptions, metrics, event samples, partner text, membership tiers, downloadable templates, contact details, and the exact address must be present exactly as provided in the blueprint. (Where contact phone +91 is +91 XXXXX XXXXX, leave placeholder or environment var.)
+
+Provide clear CMS fields so non-devs can update events, partners, news, and startup showcase.
+
+Pages & content structure (map — use this exact order & content):
+
+Home — full content as in blueprint (Hero, Quick Intro, What We Do icons, Signature Programs, Impact Highlights with animated numbers, Upcoming Events with sample events, Partners, Footer)
+
+About Us — Who we are; Vision; Mission; Core Objectives (10 items; each 2–3 lines); Why Kerala needs KEF; Leadership team (photo + 3-line bios)
+
+Programs — Master list + detailed sub-sections for each program (start with Startup Boot Camp etc.)
+
+Startup Support — Advisory, Funding, Tools & Templates, Startup Showcase
+
+Campus Initiatives — Campus support, workshops, incubation, ambassador program
+
+Events — Upcoming / Past / Flagship / Campus events, with event card template
+
+Membership — Membership types + Signup form (fields: Name, Email, Phone, Role, Startup Name, City, Message)
+
+Resources — Articles & Insights, Downloads, Reports (KEF annual report placeholder)
+
+Partners — Partners list + Partner with us CTA
+
+Contact — full contact form and address block
+
+UI details & microcopy:
+
+CTA button copy must use the blueprint’s exact wording (primary CTA: Join the Forum, secondary: Explore Our Programs, tertiary: Partner With Us).
+
+Use subtle copy accents across site — short inspiring blurbs under headings: “Where ideas grow. Where founders rise. Where Kerala transforms.”
+
+Provide small helper microcopy under forms: “We respect your privacy — contact details will not be shared.”
+
+Accessibility & Internationalization:
+
+All pages must be keyboard-accessible.
+
+Provide lang="en-IN", readable fonts, and explicit alt text for images.
+
+Build with simple i18n scaffolding for potential Malayalam version later.
+
+Deliverables (competition-ready):
+
+Full Next.js project in Replit with README.md containing build + deploy steps.
+
+Design tokens (colors, spacings, typography) in a single tokens.ts file.
+
+Component library (Header, Footer, Hero, Card, Modal, Form, EventCard, PartnerMarquee, MetricsCounter).
+
+CMS connection example (local JSON + instructions for swapping to Sanity/Strapi).
+
+Final export: single index.html snapshot + assets for judges (plus Replit public URL).
+
+Short user guide: how to update events, partners, leadership bios, and upload the annual report.
+
+Quality & polish checklist (must be signed off before submission):
+
+All blueprint content implemented verbatim per page.
+
+Smooth hero animation + animated metrics + page transitions working; reduced-motion respects user setting.
+
+Mobile and tablet responsive breakpoints validated (mobile-first).
+
+Lighthouse: Performance >= 90; Accessibility >= 90 (fix contrast issues).
+
+No console errors on load; forms validate & submit (mocked endpoint ok).
+
+Contact email uses environment variable (e.g., NEXT_PUBLIC_CONTACT_EMAIL) so sensitive data not committed.
+
+Fallbacks for missing images (graceful placeholders).
+
+Libraries & examples to copy/paste from / reference (developer resources):
+
+Motion (Framer Motion rewrite) for animation primitives. 
+Motion
+
+Aceternity / Sera UI for pre-animated Tailwind components and patterns. 
+Aceternity UI
++1
+
+Trending animated UI libraries and motion UI best practices (micro-interactions + scroll animations). 
+DEV Community
++1
+
+Color inspiration note: use premium navy + teal + gold, with kasavu white accents to root the palette in Kerala cultural cues (gold border inspiration). 
+framerbite.com
++1
+
+What I expect from the developer / AI generator when you hand them this prompt:
+
+A fully functional Replit project implementing the above
+
+A short demo walkthrough (1–2 minute video or GIFs of hero, metrics, event modal)
+
+One commit with final production build and a public/ snapshot for judges
