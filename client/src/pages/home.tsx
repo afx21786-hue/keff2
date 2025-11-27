@@ -29,7 +29,7 @@ export default function Home() {
       <Hero />
       
       {/* Quick Intro */}
-      <section className="py-24 bg-white">
+      <section className="py-16 md:py-24 bg-white">
         <div className="container mx-auto px-4 md:px-6">
           <div className="max-w-3xl mx-auto text-center space-y-6">
             <h2 className="text-3xl md:text-4xl font-display font-bold text-primary">
@@ -47,9 +47,9 @@ export default function Home() {
       <Metrics />
 
       {/* Signature Programs */}
-      <section className="py-24 bg-muted/30">
+      <section className="py-16 md:py-24 bg-muted/30">
         <div className="container mx-auto px-4 md:px-6">
-          <div className="flex justify-between items-end mb-12">
+          <div className="flex justify-between items-end mb-8 md:mb-12">
             <div>
               <span className="text-accent font-bold tracking-wider uppercase text-sm">What We Do</span>
               <h2 className="text-3xl md:text-4xl font-display font-bold text-primary mt-2">Signature Programs</h2>
@@ -76,11 +76,11 @@ export default function Home() {
       </section>
 
       {/* Upcoming Events */}
-      <section className="py-24 bg-background relative overflow-hidden">
+      <section className="py-16 md:py-24 bg-background relative overflow-hidden">
         <div className="absolute top-0 right-0 w-1/2 h-full bg-accent/5 -skew-x-12 pointer-events-none" />
         
         <div className="container mx-auto px-4 md:px-6 relative z-10">
-          <div className="text-center mb-16">
+          <div className="text-center mb-12 md:mb-16">
             <span className="text-accent font-bold tracking-wider uppercase text-sm">Network & Learn</span>
             <h2 className="text-3xl md:text-4xl font-display font-bold text-primary mt-2">Upcoming Events</h2>
             <p className="text-muted-foreground mt-4 max-w-2xl mx-auto">
@@ -97,9 +97,9 @@ export default function Home() {
       </section>
 
       {/* CTA Section */}
-      <section className="py-24 bg-primary text-white relative overflow-hidden">
+      <section className="py-16 md:py-24 bg-primary text-white relative overflow-hidden">
         <div className="absolute inset-0">
-           <img 
+           <img  
              src="/attached_assets/generated_images/abstract_energetic_texture.png" 
              className="w-full h-full object-cover opacity-20 mix-blend-overlay" 
              alt="Background"
@@ -107,7 +107,7 @@ export default function Home() {
         </div>
         
         <div className="container mx-auto px-4 md:px-6 relative z-10">
-          <div className="bg-white/10 backdrop-blur-lg rounded-3xl p-12 md:p-16 border border-white/20 shadow-2xl text-center max-w-4xl mx-auto">
+          <div className="bg-white/10 backdrop-blur-lg rounded-3xl p-8 md:p-16 border border-white/20 shadow-2xl text-center max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-5xl font-display font-bold mb-6">
               Ready to Start Your Journey?
             </h2>

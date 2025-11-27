@@ -50,7 +50,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
           </Link>
 
           {/* Desktop Nav */}
-          <nav className="hidden xl:flex items-center gap-1">
+          <nav className="hidden lg:flex items-center gap-1">
             {NAV_LINKS.map((link) => (
               <Link 
                 key={link.href} 
@@ -86,7 +86,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
             </Link>
             
             <button 
-              className="xl:hidden p-2 text-foreground"
+              className="lg:hidden p-2 text-foreground"
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
             >
               {isMobileMenuOpen ? <X /> : <Menu />}
@@ -102,7 +102,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
             initial={{ opacity: 0, y: -20 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -20 }}
-            className="fixed inset-0 z-40 bg-background pt-24 px-6 xl:hidden overflow-y-auto"
+            className="fixed inset-0 z-40 bg-background pt-24 px-6 lg:hidden overflow-y-auto"
           >
             <div className="flex flex-col gap-6">
               {NAV_LINKS.map((link) => (

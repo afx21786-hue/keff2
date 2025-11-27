@@ -35,7 +35,7 @@ export default function Hero() {
             Reimagining Kerala's Startup Ecosystem
           </div>
 
-          <h1 className="font-display font-bold text-5xl md:text-7xl leading-[1.1] text-white">
+          <h1 className="font-display font-bold text-4xl sm:text-5xl md:text-6xl lg:text-7xl leading-[1.1] text-white">
             Where Ideas <span className="text-transparent bg-clip-text bg-gradient-to-r from-accent to-teal-300">Grow.</span><br />
             Where Founders <span className="text-transparent bg-clip-text bg-gradient-to-r from-gold to-yellow-200">Rise.</span>
           </h1>
