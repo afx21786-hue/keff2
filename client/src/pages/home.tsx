@@ -61,7 +61,7 @@ export default function Home() {
             </Link>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
             {SIGNATURE_PROGRAMS.slice(0, 6).map((program, index) => (
               <ProgramCard key={index} {...program} delay={index * 0.1} />
             ))}
@@ -88,7 +88,7 @@ export default function Home() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
             {UPCOMING_EVENTS.map((event) => (
               <EventCard key={event.id} event={event} />
             ))}
@@ -114,14 +114,14 @@ export default function Home() {
             <p className="text-xl text-white/80 mb-10 max-w-2xl mx-auto">
               Join a community of 500+ founders and change-makers. Access mentorship, funding, and the support you need to scale.
             </p>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
+            <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center">
               <Link href="/membership">
-                <Button size="lg" className="bg-gold hover:bg-gold/90 text-primary font-bold h-14 px-10 text-lg">
+                <Button size="lg" className="bg-gold hover:bg-gold/90 text-primary font-bold h-12 sm:h-14 px-6 sm:px-10 text-base sm:text-lg w-full sm:w-auto">
                   Become a Member
                 </Button>
               </Link>
               <Link href="/partners">
-                <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-primary h-14 px-10 text-lg">
+                <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-primary h-12 sm:h-14 px-6 sm:px-10 text-base sm:text-lg w-full sm:w-auto">
                   Partner With Us
                 </Button>
               </Link>
