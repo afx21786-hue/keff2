@@ -7,7 +7,7 @@ import conclaveImg from "@assets/generated_images/premium_founders_conclave_even
 
 export default function Hero() {
   return (
-    <section className="relative min-h-screen flex items-center bg-primary pb-20 pt-32 md:pt-20 md:pb-0">
+    <section className="relative bg-primary py-16 md:py-24 lg:py-32 flex items-center overflow-hidden">
       {/* Background Image with Parallax-like effect */}
       <div className="absolute inset-0 z-0">
         <img 
@@ -22,29 +22,29 @@ export default function Hero() {
       {/* Decorative Elements */}
       <div className="absolute top-20 right-0 w-96 h-96 bg-accent/20 rounded-full blur-[120px] pointer-events-none" />
 
-      <div className="container mx-auto px-4 md:px-6 relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+      <div className="container mx-auto px-4 md:px-6 relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center">
         {/* Text Content */}
         <motion.div
           initial={{ opacity: 0, x: -50 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 0.8, ease: "easeOut" }}
-          className="space-y-8"
+          className="space-y-6"
         >
           <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-white/10 backdrop-blur-sm text-gold text-sm font-medium">
             <span className="w-2 h-2 rounded-full bg-gold animate-pulse" />
             Reimagining Kerala's Startup Ecosystem
           </div>
 
-          <h1 className="font-display font-bold text-4xl sm:text-5xl md:text-6xl lg:text-7xl leading-[1.1] text-white">
+          <h1 className="font-display font-bold text-3xl sm:text-4xl md:text-5xl lg:text-6xl leading-[1.15] text-white">
             Where Ideas <span className="text-transparent bg-clip-text bg-gradient-to-r from-accent to-teal-300">Grow.</span><br />
             Where Founders <span className="text-transparent bg-clip-text bg-gradient-to-r from-gold to-yellow-200">Rise.</span>
           </h1>
 
-          <p className="text-lg md:text-xl text-white/80 max-w-xl leading-relaxed">
+          <p className="text-base md:text-lg text-white/80 max-w-xl leading-relaxed">
             A unique, premium platform connecting the next generation of entrepreneurs with mentors, investors, and a community that believes in the power of Kerala's youth.
           </p>
 
-          <div className="flex flex-col sm:flex-row gap-4 pt-4">
+          <div className="flex flex-col sm:flex-row gap-3 pt-2">
             <Link href="/membership">
               <Button size="lg" className="bg-gold hover:bg-gold/90 text-primary font-bold text-base h-14 px-8 shadow-lg shadow-gold/20">
                 Join the Forum
