@@ -39,11 +39,11 @@ export default function Layout({ children }: { children: React.ReactNode }) {
             <div className="w-10 h-10 bg-primary rounded-lg flex items-center justify-center text-white font-display font-bold text-xl shadow-lg group-hover:scale-105 transition-transform">
               K
             </div>
-            <div className="flex flex-col justify-center">
-              <span className="font-display font-bold text-lg leading-tight text-primary tracking-tight">
+            <div className="flex flex-col justify-center text-left">
+              <span className="font-display font-bold text-lg md:text-xl leading-none text-primary tracking-tight whitespace-nowrap">
                 Kerala Economic Forum
               </span>
-              <span className="text-[10px] font-medium text-muted-foreground tracking-wider uppercase mt-0.5">
+              <span className="text-[10px] font-medium text-muted-foreground tracking-wider uppercase mt-1">
                 Where Ideas Grow
               </span>
             </div>
